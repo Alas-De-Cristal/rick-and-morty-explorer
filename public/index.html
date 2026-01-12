@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rick and Morty Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Rick and Morty Explorer</h1>
+    <p class="subtitle">
+        Explora personajes del universo de Rick and Morty usando filtros avanzados.
+        La información se obtiene en tiempo real desde una API pública.
+    </p>
+</header>
+
+<div class="form-container">
+    <form action="/buscar" method="POST">
+
+        <label>Nombre del personaje</label>
+        <input type="text" name="nombre" placeholder="Ej: Rick, Morty" required>
+
+        <label>Estado</label>
+        <select name="estado">
+            <option value="">Todos</option>
+            <option value="alive">Vivo</option>
+            <option value="dead">Muerto</option>
+            <option value="unknown">Desconocido</option>
+        </select>
+
+        <label>Género</label>
+        <select name="genero">
+            <option value="">Todos</option>
+            <option value="male">Masculino</option>
+            <option value="female">Femenino</option>
+        </select>
+
+        <button type="submit">🔍 Buscar personajes</button>
+
+    </form>
+</div>
+
+<footer class="footer">
+    <p>Proyecto académico – Desarrollo de Aplicaciones Web</p>
+    <p>Consumo de API REST pública (Rick and Morty API)</p>
+</footer>
+
+</body>
+</html>
